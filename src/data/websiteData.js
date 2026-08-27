@@ -100,7 +100,7 @@ export const aboutContent = {
   heading: 'Trusted Vedic Guidance With Traditional Wisdom',
   image: image4,
   paragraphs: [
-    'With over 15 years of experience in Vedic astrology and Vastu Shastra, our centre offers guidance that blends ancient scriptures with a practical, modern understanding of everyday life.',
+    'With over 21+ years of experience in Vedic astrology and Vastu Shastra, our centre offers guidance that blends ancient scriptures with a practical, modern understanding of everyday life.',
     'Every consultation is personalized — we study your birth chart in detail before offering remedies or advice, and every session is kept completely confidential.',
     'Consultations are available both online and in person, so you can seek guidance whether you are visiting our centre in Bengaluru or joining from anywhere in the world.',
   ],
@@ -114,10 +114,10 @@ export const aboutContent = {
 
 // ---- 5. STATS SECTION -------------------------------------------------------
 export const stats = [
-  { value: 15, suffix: '+', label: 'Years Experience' },
+  { value: 21, suffix: '+', label: 'Years Experience' },
   { value: 10000, suffix: '+', label: 'Consultations' },
-  { value: 8500, suffix: '+', label: 'Happy Clients' },
-  { value: 20, suffix: '+', label: 'Specialized Services' },
+  { value: 26000, suffix: '+', label: 'Happy Clients' },
+  { value: 22, suffix: '+', label: 'Specialized Services' },
 ]
 
 // ---- 6. MAIN SERVICES SECTION -----------------------------------------------
