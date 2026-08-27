@@ -1,9 +1,16 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
+import { resolve } from 'path'
 
-// This is the main config file for Vite.
-// It just tells Vite "we are using React" so it knows how to handle .jsx files.
 export default defineConfig({
-  plugins: [react()]
-  
+  plugins: [react()],
+
+  build: {
+    rollupOptions: {
+      input: {
+        main: resolve(__dirname, 'index.html'),
+        pujas: resolve(__dirname, 'pujas.html'),
+      },
+    },
+  },
 })
